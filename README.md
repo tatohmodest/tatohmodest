@@ -187,7 +187,7 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 
 <img src="https://github-readme-stats.vercel.app/api?username=tatohmodest&show_icons=true&theme=chartreuse-dark&bg_color=0a0d0b&title_color=00d084&text_color=b8ccbe&icon_color=00d084&border_color=1e2a22&border_radius=8&count_private=true&include_all_commits=true" height="185" alt="GitHub Stats" />
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatohmodest&layout=compact&theme=chartreuse-dark&bg_color=0a0d0b&title_color=00d084&text_color=b8ccbe&border_color=1e2a22&border_radius=8&langs_count=8&hide_border=false" height="185" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatohmodest&layout=compact&size_weight=0.5&count_weight=0.5&hide=html,css,roff,batchfile,powershell&theme=chartreuse-dark&bg_color=0a0d0b&title_color=00d084&text_color=b8ccbe&border_color=1e2a22&border_radius=8&langs_count=8&hide_border=false" height="185" alt="Top Languages" />
 
 </div>
 
