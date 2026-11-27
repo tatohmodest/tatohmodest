@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0a0d0b,00d084&height=160&section=header&text=Tatoh%20Modest%20Wilton&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Engineer%20%C2%B7%20Founder%20%C2%B7%20Educator%20%C2%B7%20Creator&descAlignY=66&descAlign=50&descSize=16&descColor=00d084" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0a0d0b,00d084&height=160&section=header&text=Tatoh%20Modest%20Wilton&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Backend%20Engineer%20(Java%20%C2%B7%20Spring%20Boot)%20%C2%B7%20Founder%20%C2%B7%20Educator&descAlignY=66&descAlign=50&descSize=16&descColor=00d084" width="100%" />
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00D084&center=true&vCenter=true&random=false&width=560&lines=Full-Stack+Engineer+%26+Founder+%F0%9F%9A%80;Building+SaaS+%7C+LMS+%7C+APIs+%7C+Creator+Platforms;4%2B+Years+Professional+%E2%80%94+7%2B+Years+Overall;Founder+of+Looping+Binary+%F0%9F%8C%8D;Educator+at+4+Institutions+%F0%9F%8F%AB;Open+to+International+Contracts+%E2%9C%85" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00D084&center=true&vCenter=true&random=false&width=560&lines=Java+%26+Spring+Boot+Backend+Engineer+%E2%98%95;Fintech%3A+Ledgers+%7C+Payments+%7C+Mobile+Money;Full-Stack+Engineer+%26+Founder+%F0%9F%9A%80;Building+SaaS+%7C+LMS+%7C+APIs+%7C+Creator+Platforms;4%2B+Years+Professional+%E2%80%94+7%2B+Years+Overall;Founder+of+Looping+Binary+%F0%9F%8C%8D;Educator+at+4+Institutions+%F0%9F%8F%AB;Open+to+International+Contracts+%E2%9C%85" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -15,7 +15,7 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=tatohmodest&color=00d084&style=for-the-badge&label=PROFILE+VIEWS)
-![Repos](https://img.shields.io/badge/85%2B%20REPOS-%2300d084?style=for-the-badge&logo=github&logoColor=white)
+![Repos](https://img.shields.io/badge/125%2B%20REPOS-%2300d084?style=for-the-badge&logo=github&logoColor=white)
 ![Hours](https://img.shields.io/badge/9000%2B%20HOURS%20WORKED-%230a0d0b?style=for-the-badge&logo=clockify&logoColor=00d084)
 
 </div>
@@ -45,7 +45,7 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 
 |  🗓️ Years | 🚀 Projects | ⏱️ Hours | 🌿 Repos |
 |:---:|:---:|:---:|:---:|
-| **4+** | **12+** | **9 000+** | **85+** |
+| **4+** | **15+** | **9 000+** | **125+** |
 | Professional Experience | Completed | Time Worked | GitHub |
 
 </div>
@@ -60,13 +60,13 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 [![Frontend Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,flutter&theme=dark)](https://skillicons.dev)
 
 ### ⚙️ Backend
-[![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,flask,fastapi&theme=dark)](https://skillicons.dev)
+[![Backend Skills](https://skillicons.dev/icons?i=java,spring,nodejs,express,nestjs,python,django,flask,fastapi&theme=dark)](https://skillicons.dev)
 
 ### 🗄️ Databases & ORM
 [![Database Skills](https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase,prisma&theme=dark)](https://skillicons.dev)
 
 ### 🔧 DevOps & Infra
-[![Infra Skills](https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,aws&theme=dark)](https://skillicons.dev)
+[![Infra Skills](https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,githubactions,aws&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -77,16 +77,17 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 
 | Category | Technologies |
 |---|---|
-| **Languages** | JavaScript · TypeScript · Python |
-| **Frontend** | React · Next.js · React Native · Flutter · Tailwind CSS · React Three Fiber |
-| **Backend** | Node.js · Express · NestJS · Django · Flask · FastAPI |
-| **Databases** | MongoDB · PostgreSQL · MySQL · Supabase |
+| **Languages** | Java · TypeScript · JavaScript · Python · C++ |
+| **Frontend & Mobile** | React · Next.js · Capacitor · PWA · React Native · Flutter · Tailwind CSS · Motion · React Three Fiber |
+| **Backend** | **Java 21 · Spring Boot 3.3 · Spring Security · Spring Data JPA / Hibernate** · Node.js · Express · NestJS · Django · Flask · FastAPI |
+| **Databases** | PostgreSQL · Flyway · MySQL · MongoDB · Supabase · H2 |
 | **ORM / Query** | Prisma · Drizzle ORM · Mongoose |
 | **Real-Time** | WebRTC · WebSockets · Agora · 100ms |
-| **Payments** | Flutterwave · PayUnit · Stripe · PayPal |
+| **Payments** | Double-entry ledgers · idempotent APIs · PayUnit (MTN MoMo, Orange Money) · Stripe · PayPal · Flutterwave |
 | **Auth** | OAuth 2.0 · JWT · Passwordless (magic-code) · RBAC |
-| **DevOps** | Docker · Kubernetes · Linux · Nginx · AWS S3 |
+| **DevOps** | Docker · Kubernetes · Nginx · Linux · GitHub Actions · DigitalOcean · AWS S3 · Cloudflare R2 |
 | **SEO** | Next.js `generateMetadata` · JSON-LD · `sitemap.ts` · Google Search Console |
+| **IT Service Mgmt** | ITIL · GLPI · Odoo |
 | **Data & AI** | Pandas · NumPy · Matplotlib · Seaborn · Excel (Advanced) · LangChain |
 
 </details>
@@ -101,7 +102,9 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 <br/>
 
 - 🚀 Founded and lead a software company building scalable SaaS, e-commerce, LMS & developer tooling for local and international clients
-- 🏗️ Architected the full LB ecosystem: centralized auth, coin/rewards API, Junior Dev tournament, Intellex LMS, LB Tech Shop, internship portal
+- 🏗️ Built and run the LB product line: **LBM** (business suite), **LBPay** (payments platform), **Zela** (social commerce with escrow), Intellex LMS, Junior Dev, LB Tech Shop, plus central auth and a coin/rewards API
+- 🤝 Delivered client platforms such as **[Pejah](https://pejah.com)** (booking, reminders, admin portal) hosted on DigitalOcean
+- ☕ Built **[MiniPay](https://github.com/tatohmodest/minipay)** in **Java 21 / Spring Boot 3.3**: double-entry ledger, row locking, idempotent payments, Spring Security, 30 tests incl. a security attack suite, Docker + Kubernetes
 - 📈 Designed end-to-end SEO pipelines (Next.js `generateMetadata`, JSON-LD, `sitemap.ts`, GSC) with bilingual content strategies for Cameroonian markets
 - 🎓 Launched 6-discipline internship tracks: Software Dev · UI/UX · Data & AI · Digital Marketing · Business · Content Creation
 - 🌱 Grew **Intellex** from a 600+ member WhatsApp community into a structured LMS with subscription tiers and mentorship
@@ -146,8 +149,8 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 | Institution | Role | Tags | Period |
 |---|---|---|---|
 | **Seven Advanced Academy** | Full-Stack Development Instructor | Next.js · Node.js · MongoDB · PostgreSQL | 2023 – Present |
-| **Seven International University** | Linux Administration Tutor | Linux · Server Management | 2025 – Present |
-| **Brains University** | OOP Instructor | Design Patterns · Architecture | 2025 |
+| **Seven International University** | Lecturer, Linux & IT Service Management | Linux · Odoo · GLPI · ITIL | 2025 – Present |
+| **Brains University** | OOP Instructor (Java & C++) | Java · C++ · OOP · Design Patterns | 2025 |
 | **Saint Monica University** | Digital Marketing Manager | Campaigns · Branding · SEO | 2024 – 2025 |
 
 </details>
@@ -160,16 +163,19 @@ Proven at leading teams, delivering real-world software, integrating payment & s
 
 | # | Project | Description | Stack | Link |
 |:---:|---|---|---|:---:|
-| `_01` | **SG Superfans** | Creator/fan monetization · live streaming, WebRTC video calling, reels, stories, subscriptions, 3 payment gateways | Node.js · WebRTC · Agora · Stripe · PayPal | [↗](https://sgsuperfans.com) |
-| `_02` | **Junior Dev Platform** | Competitive developer training · coin economy, team formation, tier pricing, peer review, leaderboard | Next.js · PostgreSQL · Flutterwave | [↗](https://juniordev.loopingbinary.com) |
-| `_03` | **Intellex LMS** | Full LMS grown from 600+ member WhatsApp community · PDF invoices, mentorship tiers, early access | Next.js · Supabase · Drizzle ORM | [↗](https://intellex.loopingbinary.com) |
-| `_04` | **LB Tech Shop** | E-commerce with full SEO pipeline · JSON-LD, sitemap, bilingual targeting, GSC integration | Next.js · SEO · JSON-LD | [↗](https://shop.loopingbinary.com) |
-| `_05` | **LB Auth Server** | OAuth 2.0 · passwordless magic-code login, cross-subdomain sessions, wallet provisioning, "Sign in with LB" | Next.js · PostgreSQL · OAuth 2.0 · JWT | [↗](https://auth.loopingbinary.com) |
-| `_06` | **LB App — Ecosystem Hub** | Central LB platform · coin/rewards API, Developer Console, third-party OAuth integration | Next.js · PostgreSQL · REST API | [↗](https://app.loopingbinary.com) |
-| `_07` | **Internship Platform** | Onboarding & management portal across 6 disciplines with structured tracks | Next.js · PostgreSQL · REST API | [↗](https://intern.loopingbinary.com) |
-| `_08` | **BeautyGlow** | E-commerce & brand website for a cosmetics company · product showcase, online presence | Next.js · Tailwind · SEO | [↗](https://beautyglow.loopingbinary.com) |
-| `_09` | **Presto** | Multi-feature business management · onboarding, event scheduling, staff RBAC, Flutter integration | Node.js · Express · MongoDB · PostgreSQL · Flutter | — |
-| `_10` | **Looping Binary** | Official company website · SaaS products, ecosystem hub, digital solutions | Next.js · SEO · Brand | [↗](https://loopingbinary.com) |
+| `_01` | **LBM** | All-in-one business suite · POS with split cash/MoMo/Orange payments, unit-level stock, expiry, repairs with live tracking, production, profit reports, CRM, custom-domain stores, AI assistant | TypeScript · Next.js · Supabase PostgreSQL · PayUnit · Cloudflare R2 · Resend · WhatsApp · Gemini | [↗](https://lbm.loopingbinary.com) |
+| `_02` | **LBPay** | Payments platform for Cameroon · ledger wallets, merchant console (KYC, collections, QR, settlements), developer API keys + webhooks, admin, Android/iOS apps | Next.js · Supabase PostgreSQL · PayUnit · Capacitor · TanStack Query · Cloudflare | [↗](https://lbpay.loopingbinary.com) |
+| `_03` | **MiniPay** | Wallet backend · double-entry ledger, row locks, idempotent payments, OTP + PIN, 2% fees, admin, PWA · 17-attack security test suite | Java 21 · Spring Boot 3.3 · PostgreSQL · Docker · Kubernetes · Next.js | [↗](https://minipay.loopingbinary.com) · [code](https://github.com/tatohmodest/minipay) |
+| `_04` | **Zela** | Social commerce marketplace · verified vendors, social feed, escrow, mobile-money payments | Next.js · Node.js · PostgreSQL · Tailwind | [↗](https://zela.loopingbinary.com) |
+| `_05` | **Pejah** (client) | Braiding studio platform · online booking, admin portal, client dashboard, scheduled email reminders, SMS, push | Next.js 15 · NextAuth · Prisma · Supabase · Cloudflare R2 · Resend · Twilio | [↗](https://pejah.com) |
+| `_06` | **SG Superfans** | Creator/fan monetization · live streaming, WebRTC video calling, reels, stories, subscriptions, 3 payment gateways | Node.js · WebRTC · Agora · Stripe · PayPal | [↗](https://sgsuperfans.com) |
+| `_07` | **LB Auth + Ecosystem Hub** | OAuth 2.0 · passwordless login, cross-subdomain sessions, "Sign in with LB", coin/rewards API, Developer Console | Next.js · PostgreSQL · OAuth 2.0 · JWT | [↗](https://loopingbinary.com) |
+| `_08` | **Intellex LMS** | Full LMS grown from 600+ member WhatsApp community · PDF invoices, mentorship tiers, early access | Next.js · Supabase · Drizzle ORM | [↗](https://intellex.loopingbinary.com) |
+| `_09` | **Junior Dev Platform** | Competitive developer training · coin economy, team formation, peer review, leaderboard | Next.js · PostgreSQL · Flutterwave | [↗](https://juniordev.loopingbinary.com) |
+| `_10` | **LB Tech Shop** | E-commerce with full SEO pipeline · JSON-LD, sitemap, bilingual targeting | Next.js · SEO · JSON-LD | [↗](https://shop.loopingbinary.com) |
+| `_11` | **BeautyGlow** | E-commerce & brand website for a cosmetics company · product showcase, online presence | Next.js · Tailwind · SEO | [↗](https://beautyglow.loopingbinary.com) |
+| `_12` | **Presto** | Multi-feature business management · onboarding, event scheduling, staff RBAC, Flutter integration | Node.js · Express · MongoDB · PostgreSQL · Flutter | — |
+| `_13` | **Looping Binary** | Official company website · SaaS products, ecosystem hub, digital solutions | Next.js · SEO · Brand | [↗](https://loopingbinary.com) |
 
 </div>
 
